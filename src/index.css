@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Fira+Code:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-background: 0 0% 100%;
+    --color-foreground: 210 20% 10%;
+    --color-primary: 225 75% 40%;
+    --color-primary-foreground: 0 0% 100%;
+    --color-secondary: 225 55% 55%;
+    --color-secondary-foreground: 0 0% 100%;
+    --color-tertiary: 190 85% 55%;
+    --color-tertiary-foreground: 0 0% 100%;
+    --color-neutral: 210 20% 98%;
+    --color-neutral-foreground: 210 20% 15%;
+    --color-success: 155 65% 45%;
+    --color-success-foreground: 0 0% 100%;
+    --color-warning: 35 90% 55%;
+    --color-warning-foreground: 0 0% 100%;
+    --color-accent: 190 85% 55%;
+    --color-accent-foreground: 0 0% 100%;
+    --color-muted: 210 20% 98%;
+    --color-muted-foreground: 210 10% 30%;
+    --color-destructive: 0 84% 60%;
+    --color-destructive-foreground: 0 0% 100%;
+    --color-border: 210 15% 90%;
+    --color-input: 210 15% 90%;
+    --color-ring: 225 75% 40%;
+    --color-card: 0 0% 100%;
+    --color-card-foreground: 210 20% 10%;
+    --color-popover: 0 0% 100%;
+    --color-popover-foreground: 210 20% 10%;
+    
+    --font-sans: "DM Sans", sans-serif;
+    --font-body: "Inter", sans-serif;
+    --font-mono: "Fira Code", monospace;
+    
+    --radius: 8px;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  html,
+  body {
+    @apply bg-background text-foreground font-body;
+    font-weight: 300;
+    line-height: 1.5;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-sans text-foreground;
+    font-weight: 500;
+    letter-spacing: -0.025em;
+    line-height: 1.2;
+  }
+}
+
+@layer utilities {
+  .bg-grid-pattern {
+    background-image: 
+      linear-gradient(to right, hsl(210, 15%, 90%) 1px, transparent 1px),
+      linear-gradient(to bottom, hsl(210, 15%, 90%) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+}
